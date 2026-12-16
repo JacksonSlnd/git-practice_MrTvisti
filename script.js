@@ -1,3 +1,6 @@
-function validate() { 
-    return; 
+function validate() {
+    return;
+}
+function check() {
+    return false;
 }
